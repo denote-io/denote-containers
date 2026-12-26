@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "denote.containers",
+  "name": "Containers",
+  "version": "0.1.0",
+  "description": "Porto projects and Docker containers from Denote.",
+  "publisher": {
+    "name": "Denote",
+    "url": "https://github.com/denote-io/denote-containers"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/denote-io/denote-containers",
+  "icon": "icon.svg",
+  "category": "code",
+  "compatibility": {
+    "apiVersion": 1,
+    "minimumDenoteVersion": "1.1.14",
+    "maximumDenoteVersion": "2.0.0"
+  },
+  "permissions": [],
+  "entrypoint": "dist/index.js",
+  "documentation": "guide.md"
+}
